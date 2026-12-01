@@ -1,10 +1,17 @@
 ---
 title: "Dear Santa: One Table, Three Shapes of Data in EF Core 10"
 date: 2026-11-30
-slug: "dear-santa-one-table-three-shapes-of-data-in-ef-core-10"
 description: "A letter to Santa has an envelope, a wish list, and a meaning. EF Core 10 and SQL Server 2025 can store all three in one table: relational columns, a native json column, and a vector. Includes the embedding mistake that sent a seven-year-old socks."
-categories: ["efcore"]
-tags: ["ef-core", "sql-server", "json", "vector-search", "dotnet", "christmas"]
+categories:
+  - "efcore"
+tags:
+  - "ef-core"
+  - "sql-server"
+  - "json"
+  - "vector-search"
+  - "dotnet"
+  - "christmas"
+coverImage: "./images/dear-santa-one-table-three-shapes-of-data-in-ef-core-10.png"
 ---
 It's December at the North Pole and the mailroom is buried. Somewhere near the top of the pile is this one:
 
