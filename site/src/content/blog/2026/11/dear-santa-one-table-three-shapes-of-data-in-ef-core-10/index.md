@@ -14,6 +14,9 @@ tags:
 coverImage: "./images/dear-santa-one-table-three-shapes-of-data-in-ef-core-10.png"
 draft: false
 ---
+
+*This post is my entry for [C# Advent 2026](https://csadvent.christmas). Two new C# posts open every day through December 25, so go see what's behind the other doors once you're done here.*
+
 It's December at the North Pole and the mailroom is buried. Somewhere near the top of the pile is this one:
 
 > Dear Santa, I want something to build spaceships with. My sister says socks are fine. I have been mostly good this year. I will leave cookies.
