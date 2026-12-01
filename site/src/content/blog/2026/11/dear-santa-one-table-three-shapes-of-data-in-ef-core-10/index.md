@@ -12,6 +12,7 @@ tags:
   - "dotnet"
   - "christmas"
 coverImage: "./images/dear-santa-one-table-three-shapes-of-data-in-ef-core-10.png"
+draft: false
 ---
 It's December at the North Pole and the mailroom is buried. Somewhere near the top of the pile is this one:
 
