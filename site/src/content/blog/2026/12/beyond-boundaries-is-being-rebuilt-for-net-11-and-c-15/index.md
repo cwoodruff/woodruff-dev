@@ -1,10 +1,15 @@
 ---
 title: "Beyond Boundaries Is Being Rebuilt for .NET 11 and C# 15"
 date: 2026-12-01
-slug: "beyond-boundaries-is-being-rebuilt-for-net-11-and-c-15"
 description: "Beyond Boundaries is being updated for .NET 11 and C# 15: two new chapters, eight revised, 200+ new pages, all checked against the released docs."
-categories: ["network-book-sample"]
-tags: ["dotnet", ".NET", "networkprogramming", "book"]
+categories:
+  - "network-book-sample"
+tags:
+  - "dotnet"
+  - ".NET"
+  - "networkprogramming"
+  - "book"
+coverImage: "./images/beyond-boundaries-is-being-rebuilt-for-net-11-and-c-15.png"
 draft: true
 ---
 Beyond Boundaries Is Being Rebuilt for .NET 11 and C# 15
