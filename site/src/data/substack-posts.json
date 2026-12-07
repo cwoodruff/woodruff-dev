@@ -1,5 +1,14 @@
 [
  {
+  "slug": "the-bill-nobody-sends-the-architecture",
+  "title": "The Bill Nobody Sends: The Architecture Tax",
+  "subtitle": "Every architecture charges five kinds of cost. You only get a bill for one.",
+  "post_date": "2026-12-04T14:48:56.005Z",
+  "canonical_url": "https://simplicityfirstphilosophy.substack.com/p/the-bill-nobody-sends-the-architecture",
+  "wordcount": 387,
+  "type": "podcast"
+ },
+ {
   "slug": "eleven-boxes-what-is-simplicity-first",
   "title": "Eleven Boxes: What Is Simplicity-First?",
   "subtitle": "Episode 1 of the Simplicity-First podcast. A confession, one definition, and three questions to ask before you approve a design.",
@@ -295,15 +304,6 @@
   "canonical_url": "https://simplicityfirstphilosophy.substack.com/p/you-are-not-google-stop-copying-big",
   "wordcount": 2174,
   "type": "newsletter"
- },
- {
-  "slug": "the-simplicity-code-designing-intelligent",
-  "title": "The Simplicity Code: Designing Intelligent Architecture Without the Buzzwords",
-  "subtitle": "Trade Buzzword Stack for Operational Clarity, Simpler Boundaries, and Faster Change",
-  "post_date": "2026-01-25T19:32:34.411Z",
-  "canonical_url": "https://simplicityfirstphilosophy.substack.com/p/the-simplicity-code-designing-intelligent",
-  "wordcount": 140,
-  "type": "podcast"
  },
  {
   "slug": "the-cloud-native-lie-when-modern",
